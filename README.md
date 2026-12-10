@@ -12,6 +12,10 @@
 
 [Тёмная тема](docs/preview-dark.png) · [Будильники](docs/preview-alarms.png)
 
+## Видео на YouTube
+
+[Apple Clock для Windows — обзор и установка в 4K](https://www.youtube.com/watch?v=8RfEsDTd-RU).
+
 ## Скачать
 
 - **[Установщик AppleClock-Setup-1.0.10.exe](https://github.com/MaksimDenisov31/apple-clock-apple-design/releases/download/v1.0.10/AppleClock-Setup-1.0.10.exe)** — установка для текущего пользователя, меню «Пуск», необязательный ярлык рабочего стола и обычное удаление через параметры Windows.
